@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+    <h2>Мои любимые книги:</h2>
+<ul>
+  {% for book in books %}
+    <li>{{ book }}</li>
+  {% endfor %}
+</ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мой сайт</title>
+</head>
+<body>
+    <h3>Привет, {{ name }}!</h3>
+    <p>Твои coins:</p>
+    <ul>
+        {% if coins > 80 %}
+    <h4>Тренеруйся</h4>
+            <li>{{ coins }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/about/">Обо мне</a>
+</body>
+</html>
